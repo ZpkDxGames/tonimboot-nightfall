@@ -1,0 +1,14 @@
+.DS_Store
+._*
+build/
+EFI/
+**/config.plist
+**/config.plist.*
+*.efi
+*.kext/
+*.aml
+*.dmg
+*.zip
+*.log
+*.bak
+*.backup
